@@ -10,10 +10,10 @@
 	scope="application" />
 
 <%
-if(request.getAttribute(RequestDispatcher.FORWARD_REQUEST_URI) == null) {
-	response.sendRedirect("../" + RegistrationServlet.ServletShortName + "/" + RegistrationServlet.getStartPage(request));
+if(RegistrationServlet.oldJSPURLRequest(request, response)) {
 	return;
 }
+
 
 RegistrationServlet servlet = RegistrationServlet.getInstance(config);
 
@@ -100,7 +100,7 @@ ResourceBundle language = languageUtil.getLanguage(languageCode);
 										<hr>
 										<%=languageCode.equals("HU") ? "<b>MA</b>kett" : "<b>MO</b>del"%>
 										<br> 
-										<%=languageCode.equals("HU") ? "<b>NE</b>vezési" : "<b>RE</b>gistration"%>
+										<%=languageCode.equals("HU") ? "<b>NE</b>vezï¿½i" : "<b>RE</b>gistration"%>
 										<br> 
 										<%=languageCode.equals("HU") ? "<b>R</b>endszer" : "<b>S</b>ystem"%>
 									</div>
