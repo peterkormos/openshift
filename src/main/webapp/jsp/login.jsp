@@ -100,7 +100,7 @@ ResourceBundle language = languageUtil.getLanguage(languageCode);
 										<hr>
 										<%=languageCode.equals("HU") ? "<b>MA</b>kett" : "<b>MO</b>del"%>
 										<br> 
-										<%=languageCode.equals("HU") ? "<b>NE</b>vez�i" : "<b>RE</b>gistration"%>
+										<%=languageCode.equals("HU") ? "<b>NE</b>vez&eacute;si" : "<b>RE</b>gistration"%>
 										<br> 
 										<%=languageCode.equals("HU") ? "<b>R</b>endszer" : "<b>S</b>ystem"%>
 									</div>
